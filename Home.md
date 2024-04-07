@@ -18,3 +18,6 @@ Referencias
 1. [Kuan, Chai. (2020)](https://webapps.itc.utwente.nl/librarywww/papers_2018/msc/nrm/chai.pdf), 
 2. RICE CROP MAPPING USING SENTINEL-1 TIME SERIES IMAGES (CASE STUDY: MAZANDARAN, IRAN). https://isprs-archives.copernicus.org/articles/XLII-4-W18/897/2019/isprs-archives-XLII-4-W18-897-2019.pdf
 3. Rice Crop Detection Using LSTM, Bi-LSTM, and Machine Learning Models from Sentinel-1 Time Series. https://www.mdpi.com/2072-4292/12/16/2655
+
+# Sentinel 2
+Carpeta de referencias https://drive.google.com/drive/folders/14pMNA7BoUfXnYV1AolTeLGr4E94BOqh1?usp=sharing
