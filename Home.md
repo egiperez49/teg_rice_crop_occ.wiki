@@ -21,3 +21,8 @@ Referencias
 
 # Sentinel 2
 Carpeta de referencias https://drive.google.com/drive/folders/14pMNA7BoUfXnYV1AolTeLGr4E94BOqh1?usp=sharing
+
+# Hiperespectrales
+1. Datos Hiperespectrales para Sistemas Terrestres y Costeros, [Nasa](https://appliedsciences.nasa.gov/sites/default/files/2021-01/Hyperspectral_Part2_Span_Final.pdf)
+2. Estrés en cultivos, procesamiento de datos hiperespectrales, [Colombia](https://repositorio.itm.edu.co/bitstream/handle/20.500.12622/6004/Pablo_CarmonaZuluaga_2023.pdf?sequence=3&isAllowed=y)
+
